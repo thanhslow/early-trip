@@ -19,11 +19,9 @@ class Voice {
     try {
       await _tts.setLanguage('vi-VN');
       if (defaultTargetPlatform == TargetPlatform.iOS) {
-        await _tts.setIosAudioCategory(
-          IosTextToSpeechAudioCategory.playback,
-          [IosTextToSpeechAudioCategoryOptions.duckOthers],
-          IosTextToSpeechAudioMode.voicePrompt,
-        );
+        await _tts.setIosAudioCategory(IosTextToSpeechAudioCategory.playback, [
+          IosTextToSpeechAudioCategoryOptions.duckOthers,
+        ], IosTextToSpeechAudioMode.voicePrompt);
       }
     } catch (e) {
       debugPrint('TTS init: $e');

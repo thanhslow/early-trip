@@ -38,11 +38,14 @@ dependencies:
   latlong2: ^0.10.1
   geolocator: ^14.0.1
   http: ^1.6.0
-  flutter_tts: ^4.2.5
+  # Bản vendor có patch Built-in Kotlin, xem third_party/flutter_tts/VENDORED.md
+  flutter_tts:
+    path: third_party/flutter_tts
   shared_preferences: ^2.5.6
   wakelock_plus: ^1.8.2
-  google_maps_flutter: ^2.18.1
+  google_maps_flutter: ^2.20.1
   audioplayers: ^6.8.1
+  material_ui: ^1.13.0
 
 dev_dependencies:
   flutter_test:

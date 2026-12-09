@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Màn hình số kiểu đồng hồ điện tử (LED 7 đoạn).
 class SevenSegmentDisplay extends StatelessWidget {
