@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App luôn dùng giao diện tối nên không tách values-night. -->
+    <!-- Màn hình chờ, hiện từ lúc mở app đến khi Flutter vẽ khung hình đầu -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+    <!-- Nền cửa sổ phía sau giao diện Flutter, để tối cho khỏi chớp trắng -->
+    <style name="NormalTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@color/splash_background</item>
+    </style>
+</resources>

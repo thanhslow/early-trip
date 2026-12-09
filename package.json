@@ -1,0 +1,12 @@
+{
+  "name": "early-trip-hooks",
+  "private": true,
+  "description": "Chỉ dùng để cài husky (git hook) cho dự án Flutter TripMeter.",
+  "scripts": {
+    "prepare": "husky",
+    "check": "sh scripts/pre_commit.sh --all"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7"
+  }
+}
